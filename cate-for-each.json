@@ -39,7 +39,7 @@
     "IceResurfacerUnitbase", "Turtles_Gears_and_Stuff"
   ],
     "Unit creator": [
-    "BaseModelSearch", "Mirror_Color_Fix",
+    "BaseModelSearch", "Mirror_Color_Fix", "UnitCreatorPlusPlus",
     "Crawl_Braised_Ducks_UC_Kit", "TabsSkinColorMod", "Prop_Editor", "BeeCreative",
     "TechnicalItems", "ConfigurableWeaponData", "MorePalette", "Custom_Palette",
     "Final_6", "AbilityCreator", "UnlimitedClothes",
