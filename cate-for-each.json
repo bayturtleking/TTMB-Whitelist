@@ -8,7 +8,7 @@
   "Faction": [
     "modernization_port_by_lil_zalupa", "MarvelPrototype", "MilitaryForces", "HeMoDingDing_Mod",
     "Holiday", "Minecraft_in_TABS", "Zombiemod", "Cursed_Army_Of_Volumnia",
-    "ModernizationPortComplete",
+    "ModernizationPortComplete", "WarfareRemake",
     "Middle_Earth_Ring", "WinterFest", "Warhammer_40K", "Neon_faction",
     "Medieval2Spookified", "strange_thing", "Anime_Tabs", "DanJoMeShi",
     "Chinese_myth", "ColonialFaction", "Expansionary", "Nomads", "Anime Mods",
@@ -46,7 +46,7 @@
     "Final_6", "AbilityCreator", "UnlimitedClothes",
     "MoveEditor", "ColorFulUC", "Wasteland_Robots",
     "UCM", "UnitCreator", "EasyEditor", "Stitched_Items",
-    "ClothCollider", "MoveEditorTool", "Unit_Appearance_Reset",
+    "ClothCollider", "MoveEditorTool", "Unit_Appearance_Reset", "NoBaseClothingFilter",
     "Better_Tracing", "PossessInUC", "WeaponEditor", "SUPER_CAT_Stats_Editor", "SUPER_CAT_Data_Editor"
   ],
   "Quality of Life": [
