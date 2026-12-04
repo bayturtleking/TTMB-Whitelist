@@ -57,6 +57,7 @@
     "StarStamped", "Zeropurchase", "TeamColorChange", "DamageIndicator",
     "FPS_Counter_Mod", "SpookySort", "FailedLoadFix", "KeepTheSecrets",
     "Reinforcements", "VanillaPlus", "Totally_Accurate_Quality_of_Life", "FriendlyFireToggle",
+    "PossessionModes",
     "SQOL", "BetterTimeControl", "TacticalDamageScaling", "Super_Cat_Ultimate_Placement", "Super_Cat_Super_Placement", "Whats_that_mod"
   ],
   "Performance": [
