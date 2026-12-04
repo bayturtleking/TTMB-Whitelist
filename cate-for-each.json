@@ -67,7 +67,7 @@
     "ChineseTranslationForSomeMods", "tabs_Korean_translation", "Arabic", "ArabicLocalization", "TABS_Korean_Localization"
   ],
   "Addons for Mods": [
-    "CustomContent_RoguelikeMode_Patch", "Skill_Control_Fix", "Quick_Boost", "SLMA_Core_Fix", "Revert_Seraphim_Nerf", "Toybox_Destructibles", "UnitCreatorPlusPlus_Addons"
+    "CustomContent_RoguelikeMode_Patch", "Skill_Control_Fix", "Quick_Boost", "SLMA_Core_Fix", "Revert_Seraphim_Nerf", "Toybox_Destructibles", "UnitCreatorPlusPlus_Addons", "TacticalSquads"
   ],
   "Gamemodes": [
     "RoguelikeMode", "FreeForAll", "GladiatorManager", "MarathonMode", "TabsTeamfightTactics", "ArenaRoyalePvP", "TABSAutoChessMode", "TABS_Bannerlord", "Siege_Mod", "Attrition"
@@ -87,7 +87,7 @@
   "Other": [
     "TABS_Cinematic_Overhaul", "CustomMusic", "FantasyDefinitive", "AbyssalEyeMod",
     "Conquest_Mode_beta", "FourTeams",
-     "Foreign_forces", "Zero",
+     "Foreign_forces", "Zero", "ArcherVolley",
     "MoreGraphics", "TGCore", "ApproachGod", "Outline_Patch",
     "Ultra_Tabs_Mod_Pack", "Peak_Tabs_Mod_Pack", "ProjectileForce", "WeaponBash",
     "Zombification", "Tactics", "BreakableShields",
@@ -106,7 +106,7 @@
     "Hackerblock", "Ancientstrengthen", "MetalMetals",
     "IceG", "Lasagna", "Strengthenedtwooldmilitaryunits", "STAWE",
     "RealValkyrie", "Negatives_Modpack", "MinecraftHurtVisuals", "UFoxLib",
-    "TABSAimod", 
+    "TABSAimod", "TacticalSquads",
     "RemovedContentMod", "FhpSLibrary", "BreakHead", "UMT",
     "Rebalancing", "Infiniteblock", "YesTribalstrengthening", "Tribalstrengthening",
     "IceAndFireBuff", "Wraith", "Too_Many_Damage", "SUPER_CAT_Battle_Playback"
