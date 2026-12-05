@@ -68,7 +68,7 @@
     "ChineseTranslationForSomeMods", "tabs_Korean_translation", "Arabic", "ArabicLocalization", "TABS_Korean_Localization"
   ],
   "Addons for Mods": [
-    "CustomContent_RoguelikeMode_Patch", "Skill_Control_Fix", "Quick_Boost", "SLMA_Core_Fix", "Revert_Seraphim_Nerf", "Toybox_Destructibles", "UnitCreatorPlusPlus_Addons", "TacticalSquads"
+    "CustomContent_RoguelikeMode_Patch", "Skill_Control_Fix", "Quick_Boost", "SLMA_Core_Fix", "Revert_Seraphim_Nerf", "Toybox_Destructibles", "UnitCreatorPlusPlus_Addons", "TacticalSquads", "AACExtras"
   ],
   "Gamemodes": [
     "RoguelikeMode", "FreeForAll", "GladiatorManager", "MarathonMode", "TabsTeamfightTactics", "ArenaRoyalePvP", "TABSAutoChessMode", "TABS_Bannerlord", "Siege_Mod", "Attrition"
