@@ -8,5 +8,15 @@
     "a": "BayTurtleKing",
     "de": "Easy loading, compiling, editing, and sharing of custom abilities at runtime",
     "r": "https://cdn.jsdelivr.net/gh/bayturtleking/TABS-turtle-ability-loader-Csharp@main/TTMBreadme.md"
+  },
+    {
+    "t": "More FPS: Experimental",
+    "exid": 1,
+    "i": "https://cdn.jsdelivr.net/gh/bayturtleking/MoreFPS-Experimental@refs/heads/main/icon.png",
+    "d": "https://github.com/bayturtleking/MoreFPS-Experimental/releases/download/latest/MoreFPS-BETA.zip",
+    "dt": "2026-12-11T01:36:00Z",
+    "a": "BayTurtleKing",
+    "de": "Attempts to increase FPS in large battles. (BETA/EXPERIMENTAL VERSION)",
+    "r": "https://cdn.jsdelivr.net/gh/bayturtleking/MoreFPS-Experimental@refs/heads/main/README.md"
   }
 ]
