@@ -15,6 +15,7 @@
     "ModernWarfare", "KaijuTABS",
     "Shuidimension", "Martial_Mod", "NarutoMod", "AnimalKingdom", "Subunits",
     "Kaiju_Project", "YuanNian", "SkyfallArtillery", "GreekNapoleon",
+    "DragonBallLegends", "TABS_NewSkills",
     "JoJoMod", "PopCulture", "TerrariaMod", "Neon_Empire", "HorizonCarMod",
     "DuogeChinaMod", "SpyxFamily", "kingdomRush", "ChineseDynasties",
     "Dark_Void_Faction", "Star_Wars_Civil_War_TASW", "Random_Units", "DeflectGods",
@@ -31,14 +32,14 @@
     "Dim1", "Hacker_Peasant", "StarFan_Birthday", "HackerX", "TheDudeV1",
     "Scp173", "R2M", "TABSKingMod", "ChickenSoldiers",
     "WIP", "Home_Style_Wendigo_Birthday", "FlameHua_Birthday", "LegendsQuest",
-    "WuJiaCun",
+    "WuJiaCun", "Diablo_Lord_of_Terror",
     "JieBro", "AntMan", "ChickBeautiful", "SummonerCreator",
     "RandomUnit", "TABSGodMod", "SuperBoxerPlus", "HARDBARDS",
     "DeflectShieldGod", "cost_renovation", "Fire_S_Mythos", "Formations_Mod"
   ],
   "Abilities and Gear/Cosmetics": [
     "Mobility_Abilities", "Shining_Years_And_Days", "BulletproofSKills", "Turtle's Ability Loader (C#)", "AbilityCreator", "Runic_Spells", "Azzymoof_Historical_Weapon_Pack", "Thanos", "Randomstuff", "Longrangebullet",
-    "IceResurfacerUnitbase", "Turtles_Gears_and_Stuff", "ModernizationUnitCreator", "UnitCreatorPlusPlus_Addons"
+    "IceResurfacerUnitbase", "Turtles_Gears_and_Stuff", "ModernizationUnitCreator", "UnitCreatorPlusPlus_Addons", "TABS_NewSkills"
   ],
     "Unit creator": [
     "BaseModelSearch", "Mirror_Color_Fix", "UnitCreatorPlusPlus",
@@ -69,7 +70,7 @@
     "ChineseTranslationForSomeMods", "tabs_Korean_translation", "Arabic", "ArabicLocalization", "TABS_Korean_Localization"
   ],
   "Addons for Mods": [
-    "CustomContent_RoguelikeMode_Patch", "Skill_Control_Fix", "Quick_Boost", "SLMA_Core_Fix", "Revert_Seraphim_Nerf", "Toybox_Destructibles", "UnitCreatorPlusPlus_Addons", "TacticalSquads", "AACExtras"
+    "CustomContent_RoguelikeMode_Patch", "Skill_Control_Fix", "Quick_Boost", "SLMA_Core_Fix", "Revert_Seraphim_Nerf", "Toybox_Destructibles", "UnitCreatorPlusPlus_Addons", "TacticalSquads", "AACExtras", "BetterHealthbars_TargetHud"
   ],
   "Gamemodes": [
     "RoguelikeMode", "FreeForAll", "GladiatorManager", "MarathonMode", "TabsTeamfightTactics", "ArenaRoyalePvP", "TABSAutoChessMode", "TABS_Bannerlord", "Siege_Mod", "Attrition"
