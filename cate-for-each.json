@@ -15,7 +15,7 @@
     "ModernWarfare", "KaijuTABS", "Crossverse",
     "Shuidimension", "Martial_Mod", "NarutoMod", "AnimalKingdom", "Subunits",
     "Kaiju_Project", "YuanNian", "SkyfallArtillery", "GreekNapoleon",
-    "DragonBallLegends", "TABS_NewSkills",
+    "DragonBallLegends", "TABS_NewSkills", "Z_Fighters", 
     "JoJoMod", "PopCulture", "TerrariaMod", "Neon_Empire", "HorizonCarMod",
     "DuogeChinaMod", "SpyxFamily", "kingdomRush", "ChineseDynasties",
     "Dark_Void_Faction", "Star_Wars_Civil_War_TASW", "Random_Units", "DeflectGods",
@@ -26,7 +26,7 @@
      "Skyfall_Ww2_Tanks", "Uma_Chibi", "Kingdom_of_Aldermark", 
     "Interesting_Units", "Missing_Content", "ChouChou_s_Unit", "HiddenUnits",
     "MoreRandomunits", "BeybladeRevamped", "MULTIVERSE", "BlackMod_Slime", "Submerged", "ModernizationPortFullAuto",
-    "ZombieMod"
+    "ZombieMod", "Anime_Girl_Teaches_Gaokao"
   ],
   "Unit or Unit Related": [
     "Dim1", "Hacker_Peasant", "StarFan_Birthday", "HackerX", "TheDudeV1",
@@ -73,13 +73,13 @@
     "CustomContent_RoguelikeMode_Patch", "Skill_Control_Fix", "Quick_Boost", "SLMA_Core_Fix", "Revert_Seraphim_Nerf", "Toybox_Destructibles", "UnitCreatorPlusPlus_Addons", "TacticalSquads", "AACExtras", "BetterHealthbars_TargetHud"
   ],
   "Gamemodes": [
-    "RoguelikeMode", "FreeForAll", "GladiatorManager", "MarathonMode", "TabsTeamfightTactics", "ArenaRoyalePvP", "TABSAutoChessMode", "TABS_Bannerlord", "Siege_Mod", "Attrition"
+    "RoguelikeMode", "FreeForAll", "GladiatorManager", "MarathonMode", "TabsTeamfightTactics", "ArenaRoyalePvP", "TABSAutoChessMode", "TABS_Bannerlord", "Siege_Mod", "Attrition", "Gaokao_Mock_Exam"
   ],
     "Online": [
     "Online_Mod_Plus_TABS", "Online_Mod"
   ],
   "Maps and Map Tools": [
-    "Map_Editing_extender", "MapMayhem", "Unbound_Terrain", "Lost_Territories_Preview", "Memento_Pueritiae", "PirateSpookified", "NavCheckEnhanced", "Physics_Castle_Builder", "TABS_Bannerlord_Maps", "MoreMaps"
+    "Map_Editing_extender", "MapMayhem", "Unbound_Terrain", "Lost_Territories_Preview", "Memento_Pueritiae", "PirateSpookified", "NavCheckEnhanced", "Physics_Castle_Builder", "TABS_Bannerlord_Maps", "MoreMaps", "ChristmasChaos"
   ],
   "Developer Tool": [
       "TABS_Camo_Creator_Prototype", "ModdingForDummies", "CASA", "CASA_Template", "UnityExplorer", "Direct_Embed_Nest"
