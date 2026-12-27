@@ -13,7 +13,7 @@
     "Medieval2Spookified", "strange_thing", "Anime_Tabs", "DanJoMeShi",
     "Chinese_myth", "ColonialFaction", "Expansionary", "Nomads", "Anime Mods",
     "ModernWarfare", "KaijuTABS", "Crossverse", "WildCreatures", "Kamen_Rider_Kabuto_Collection",
-    "NONSENSE", "Z_Fighters_Beta",
+    "NONSENSE", "Z_Fighters_Beta", "Jujutsu_Kaisen_Faction",
     "Shuidimension", "Martial_Mod", "NarutoMod", "AnimalKingdom", "Subunits",
     "Kaiju_Project", "YuanNian", "SkyfallArtillery", "GreekNapoleon",
     "DragonBallLegends", "TABS_NewSkills", "Z_Fighters", "WarfareEnhanced",
@@ -40,7 +40,7 @@
   ],
   "Abilities and Gear/Cosmetics": [
     "Mobility_Abilities", "Shining_Years_And_Days", "BulletproofSKills", "Turtle's Ability Loader (C#)", "AbilityCreator", "Runic_Spells", "Azzymoof_Historical_Weapon_Pack", "Thanos", "Randomstuff", "Longrangebullet",
-    "IceResurfacerUnitbase", "Turtles_Gears_and_Stuff", "ModernizationUnitCreator", "UnitCreatorPlusPlus_Addons", "TABS_NewSkills"
+    "IceResurfacerUnitbase", "Turtles_Gears_and_Stuff", "ModernizationUnitCreator", "UnitCreatorPlusPlus_Addons", "TABS_NewSkills", "DeepFantasy"
   ],
     "Unit creator": [
     "BaseModelSearch", "Mirror_Color_Fix", "UnitCreatorPlusPlus",
@@ -80,7 +80,7 @@
     "Online_Mod_Plus_TABS", "Online_Mod"
   ],
   "Maps and Map Tools": [
-    "Map_Editing_extender", "MapMayhem", "Unbound_Terrain", "Lost_Territories_Preview", "Memento_Pueritiae", "PirateSpookified", "NavCheckEnhanced", "Physics_Castle_Builder", "TABS_Bannerlord_Maps", "MoreMaps", "ChristmasChaos", "NONSENSE"
+    "Map_Editing_extender", "MapMayhem", "Unbound_Terrain", "Lost_Territories_Preview", "Memento_Pueritiae", "PirateSpookified", "NavCheckEnhanced", "Physics_Castle_Builder", "TABS_Bannerlord_Maps", "MoreMaps", "ChristmasChaos", "NONSENSE", "Sciencefictiongenre", "iopwyz", "Futuremilitary"
   ],
   "Developer Tool": [
       "TABS_Camo_Creator_Prototype", "ModdingForDummies", "CASA", "CASA_Template", "UnityExplorer", "Direct_Embed_Nest"
