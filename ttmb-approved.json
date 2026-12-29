@@ -19,6 +19,7 @@
   "Anime_Tabs",
   "ConfigurableWeaponData",
   "Prop_Editor", 
+  "Eye_Contact",
   "Zombiemod",
   "Zombification",
   "SkillContorl",
@@ -94,6 +95,5 @@
   "WinterFest",
   "MorePalette",
   "Unbound_Terrain",
-  "Skill_Control_Fix",
-  "Mobility_Abilities"
+  "Skill_Control_Fix"
 ]
