@@ -61,7 +61,8 @@
     "FPS_Counter_Mod", "SpookySort", "FailedLoadFix", "KeepTheSecrets",
     "Reinforcements", "VanillaPlus", "Totally_Accurate_Quality_of_Life", "FriendlyFireToggle",
     "PossessionModes", "ShowFPS", "Attack_His_Leg", "CodyQOL", "Eye_Contact",
-    "SQOL", "BetterTimeControl", "TacticalDamageScaling", "Super_Cat_Ultimate_Placement", "Super_Cat_Super_Placement", "Whats_that_mod"
+    "SQOL", "BetterTimeControl", "TacticalDamageScaling", "Super_Cat_Ultimate_Placement",
+    "Super_Cat_Super_Placement", "Whats_that_mod", "AskBeforeExit", "ThrownThingsStay"
   ],
   "Performance": [
     "More_FPS", "Quick_Boost", "Smelter", "Hide_The_Evidence",
