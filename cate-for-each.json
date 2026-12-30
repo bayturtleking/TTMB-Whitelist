@@ -58,9 +58,9 @@
     "TABSCrashLog", "StayCombatFix", "Quick_Scene", "RandomEnemyGenerator",
     "fixmod", "PSE_Fix", "FactionSelectorPatch", "DangeModUnlockAll",
     "StarStamped", "Zeropurchase", "TeamColorChange", "DamageIndicator",
-    "FPS_Counter_Mod", "SpookySort", "FailedLoadFix", "KeepTheSecrets",
+    "FPS_Counter_Mod", "SpookySort", "FailedLoadFix", "KeepTheSecrets", "UnbindKeys",
     "Reinforcements", "VanillaPlus", "Totally_Accurate_Quality_of_Life", "FriendlyFireToggle",
-    "PossessionModes", "ShowFPS", "Attack_His_Leg", "CodyQOL", "Eye_Contact",
+    "PossessionModes", "ShowFPS", "Attack_His_Leg", "CodyQOL", "Eye_Contact", "SteadyMouse",
     "SQOL", "BetterTimeControl", "TacticalDamageScaling", "Super_Cat_Ultimate_Placement",
     "Super_Cat_Super_Placement", "Whats_that_mod", "AskBeforeExit", "ThrownThingsStay"
   ],
@@ -81,7 +81,7 @@
     "Online_Mod_Plus_TABS", "Online_Mod"
   ],
   "Maps and Map Tools": [
-    "Map_Editing_extender", "MapMayhem", "Unbound_Terrain", "Lost_Territories_Preview", "Memento_Pueritiae", "PirateSpookified", "NavCheckEnhanced", "Physics_Castle_Builder", "TABS_Bannerlord_Maps", "MoreMaps", "ChristmasChaos", "NONSENSE", "Sciencefictiongenre", "iopwyz", "Futuremilitary"
+    "Map_Editing_extender", "MapMayhem", "Unbound_Terrain", "Lost_Territories_Preview", "Memento_Pueritiae", "PirateSpookified", "NavCheckEnhanced", "Physics_Castle_Builder", "TABS_Bannerlord_Maps", "MoreMaps", "ChristmasChaos", "NONSENSE", "Sciencefictiongenre", "iopwyz", "Futuremilitary", "AnchorObjects"
   ],
   "Developer Tool": [
       "TABS_Camo_Creator_Prototype", "ModdingForDummies", "CASA", "CASA_Template", "UnityExplorer", "Direct_Embed_Nest"
