@@ -20,5 +20,16 @@
     "ch": "https://raw.githubusercontent.com/bayturtleking/MoreFPS-Experimental/refs/heads/main/CHANGELOG.md",
     "de": "Attempts to increase FPS in large battles. (BETA/EXPERIMENTAL VERSION. May be behind the stable version when a beta is not released)",
     "r": "https://cdn.jsdelivr.net/gh/bayturtleking/MoreFPS-Experimental@refs/heads/main/README.md"
+  },
+      {
+    "t": "TTMB Create loader",
+    "exid": 3,
+    "i": "https://raw.githubusercontent.com/bayturtleking/TTMB_Create_Loader/refs/heads/main/icon.png",
+    "d": "https://github.com/bayturtleking/TTMB_Create_Loader/releases/latest/download/TTMB_create_loader.zip",
+    "dt": "2026-12-30T14:20:00-05:00",
+    "a": "BayTurtleKing",
+    "ch": "https://raw.githubusercontent.com/bayturtleking/TTMB_Create_Loader/refs/heads/main/CHANGELOG.md",
+    "de": "Allows you to load .TTMB mod files from TTMB Create and install them into the game.",
+    "r": "https://raw.githubusercontent.com/bayturtleking/TTMB_Create_Loader/refs/heads/main/README.md"
   }
 ]
