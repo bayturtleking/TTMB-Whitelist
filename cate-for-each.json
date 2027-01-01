@@ -11,7 +11,7 @@
     "ModernizationPortComplete", "WarfareRemake", "TankMod", "Roman_Legionaries",
     "Middle_Earth_Ring", "WinterFest", "Warhammer_40K", "Neon_faction",
     "Medieval2Spookified", "strange_thing", "Anime_Tabs", "DanJoMeShi",
-    "Wobbler_Warfare", "TeamZombie",
+    "Wobbler_Warfare", "TeamZombie", "RedDeadTABS", "Yuta_Okkotsu", "StalingradPort",
     "Chinese_myth", "ColonialFaction", "Expansionary", "Nomads", "Anime Mods",
     "ModernWarfare", "KaijuTABS", "Crossverse", "WildCreatures", "Kamen_Rider_Kabuto_Collection",
     "NONSENSE", "Z_Fighters_Beta", "Jujutsu_Kaisen_Faction", "TrainingCampsFaction",
@@ -32,7 +32,7 @@
   ],
   "Unit or Unit Related": [
     "Dim1", "Hacker_Peasant", "Alien_Empera", "StarFan_Birthday", "HackerX", "TheDudeV1",
-    "Scp173", "R2M", "TABSKingMod", "ChickenSoldiers",
+    "Scp173", "R2M", "TABSKingMod", "ChickenSoldiers", "Clocksmith_TimeLock",
     "WIP", "Home_Style_Wendigo_Birthday", "FlameHua_Birthday", "LegendsQuest",
     "WuJiaCun", "Diablo_Lord_of_Terror", "Angel_Of_Death",  "Kamen_Rider_Faiz_555",
     "JieBro", "AntMan", "ChickBeautiful", "SummonerCreator",
@@ -57,7 +57,7 @@
     "FactionUnitSort", "FactionScroll", "Combat_Stats_Tracker", "UnlockAllSecrets",
     "Faction_UI_swipe", "BetterHealthbars", "Better_UX", "BetterSpeed",
     "TABSCrashLog", "StayCombatFix", "Quick_Scene", "RandomEnemyGenerator",
-    "fixmod", "PSE_Fix", "FactionSelectorPatch", "DangeModUnlockAll",
+    "fixmod", "PSE_Fix", "FactionSelectorPatch", "DangeModUnlockAll", "AllyGuard",
     "StarStamped", "Zeropurchase", "TeamColorChange", "DamageIndicator", "Motion_Unblur",
     "FPS_Counter_Mod", "SpookySort", "FailedLoadFix", "KeepTheSecrets", "UnbindKeys",
     "Reinforcements", "VanillaPlus", "Totally_Accurate_Quality_of_Life", "FriendlyFireToggle",
@@ -66,23 +66,23 @@
     "Super_Cat_Super_Placement", "Whats_that_mod", "AskBeforeExit", "ThrownThingsStay"
   ],
   "Performance": [
-    "More_FPS", "Quick_Boost", "Smelter", "Hide_The_Evidence", "TABSPerf",
+    "More_FPS", "Quick_Boost", "Smelter", "Hide_The_Evidence", "TABSPerf", "BattleScale",
     "Optimized", "LogReducer", "No_Particles", "AntiLagMod", "More FPS: Experimental"
   ],
   "Localization": [
     "ChineseTranslationForSomeMods", "tabs_Korean_translation", "Arabic", "ArabicLocalization", "TABS_Korean_Localization", "TacticalSquadsZH"
   ],
   "Addons for Mods": [
-    "CustomContent_RoguelikeMode_Patch", "Skill_Control_Fix", "Quick_Boost", "SLMA_Core_Fix", "Revert_Seraphim_Nerf", "Toybox_Destructibles", "UnitCreatorPlusPlus_Addons", "TacticalSquads", "AACExtras", "BetterHealthbars_TargetHud", "RoguelikePlus", "TacticalSquadsZH"
+    "CustomContent_RoguelikeMode_Patch", "Skill_Control_Fix", "Quick_Boost", "SLMA_Core_Fix", "Revert_Seraphim_Nerf", "Toybox_Destructibles", "UnitCreatorPlusPlus_Addons", "TacticalSquads", "AACExtras", "BetterHealthbars_TargetHud", "RoguelikePlus", "TacticalSquadsZH", "BattleDirector"
   ],
   "Gamemodes": [
-    "RoguelikeMode", "FreeForAll", "GladiatorManager", "MarathonMode", "TabsTeamfightTactics", "ArenaRoyalePvP", "TABSAutoChessMode", "TABS_Bannerlord", "Siege_Mod", "Attrition", "Gaokao_Mock_Exam"
+    "RoguelikeMode", "FreeForAll", "GladiatorManager", "MarathonMode", "TabsTeamfightTactics", "ArenaRoyalePvP", "TABSAutoChessMode", "TABS_Bannerlord", "Siege_Mod", "Attrition", "Gaokao_Mock_Exam", "SummonWars"
   ],
     "Online": [
     "Online_Mod_Plus_TABS", "Online_Mod"
   ],
   "Maps and Map Tools": [
-    "Map_Editing_extender", "MapMayhem", "Unbound_Terrain", "Lost_Territories_Preview", "Memento_Pueritiae", "PirateSpookified", "NavCheckEnhanced", "Physics_Castle_Builder", "TABS_Bannerlord_Maps", "MoreMaps", "ChristmasChaos", "NONSENSE", "Sciencefictiongenre", "iopwyz", "Futuremilitary", "AnchorObjects", "Castles_and_Battlefields", "ToyBox"
+    "Map_Editing_extender", "MapMayhem", "Unbound_Terrain", "Lost_Territories_Preview", "Memento_Pueritiae", "PirateSpookified", "NavCheckEnhanced", "Physics_Castle_Builder", "TABS_Bannerlord_Maps", "MoreMaps", "ChristmasChaos", "NONSENSE", "FactionArenas", "Sciencefictiongenre", "iopwyz", "Futuremilitary", "AnchorObjects", "Castles_and_Battlefields", "ToyBox"
   ],
   "Developer Tool": [
       "TABS_Camo_Creator_Prototype", "ModdingForDummies", "CASA", "CASA_Template", "UnityExplorer", "Direct_Embed_Nest"
